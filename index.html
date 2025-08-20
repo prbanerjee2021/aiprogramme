@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mastering AI Programming</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .header {
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            color: white;
+            padding: 2rem 0;
+            margin-bottom: 2rem;
+            border-radius: 0 0 10px 10px;
+        }
+        .tool-card {
+            transition: transform 0.3s;
+            border-radius: 10px;
+            overflow: hidden;
+            border: none;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            height: 100%;
+        }
+        .tool-card:hover {
+            transform: translateY(-5px);
+        }
+        .nav-pills .nav-link.active {
+            background-color: #6a11cb;
+            font-weight: bold;
+        }
+        .nav-pills .nav-link {
+            color: #333;
+            font-weight: 500;
+        }
+        .code-block {
+            background-color: #2d2d2d;
+            color: #f8f8f2;
+            border-radius: 5px;
+            padding: 15px;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+        }
+        .footer {
+            background-color: #343a40;
+            color: white;
+            padding: 1rem 0;
+            margin-top: 2rem;
+        }
+        .tool-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: #6a11cb;
+        }
+        .tab-content {
+            padding: 20px;
+            background: white;
+            border-radius: 0 0 10px 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            min-height: 500px;
+        }
+        .ai-solution {
+            background: linear-gradient(45deg, #6a11cb, #2575fc);
+            color: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <div class="header text-center">
+        <div class="container">
+            <h1 class="display-4"><i class="fas fa-robot"></i> Mastering AI Programming</h1>
+            <p class="lead">Comprehensive guide to essential tools, libraries, and techniques for AI development</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Introduction -->
+        <div class="row mb-4">
+            <div class="col-12">
+                <div class="card tool-card">
+                    <div class="card-body">
+                        <h3>Essential Requirements for AI Programming</h3>
+                        <p>AI programming requires a solid foundation in several areas:</p>
+                        <ul>
+                            <li><strong>Mathematics:</strong> Linear algebra, calculus, probability, and statistics</li>
+                            <li><strong>Programming:</strong> Proficiency in Python, R, or Julia</li>
+                            <li><strong>Data Manipulation:</strong> Skills in cleaning, processing, and analyzing data</li>
+                            <li><strong>Machine Learning Algorithms:</strong> Understanding of supervised, unsupervised, and reinforcement learning</li>
+                            <li><strong>Neural Networks:</strong> Knowledge of architectures like CNNs, RNNs, and Transformers</li>
+                            <li><strong>Software Engineering:</strong> Version control, testing, and deployment practices</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tools Navigation -->
+        <div class="row">
+            <div class="col-12">
+                <ul class="nav nav-pills mb-3 justify-content-center" id="pills-tab" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="pills-python-tab" data-bs-toggle="pill" data-bs-target="#pills-python" type="button" role="tab">Python</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="pills-numpy-tab" data-bs-toggle="pill" data-bs-target="#pills-numpy" type="button" role="tab">NumPy</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="pills-pandas-tab" data-bs-toggle="pill" data-bs-target="#pills-pandas" type="button" role="tab">Pandas</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="pills-tensorflow-tab" data-bs-toggle="pill" data-bs-target="#pills-tensorflow" type="button" role="tab">TensorFlow</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="pills-pytorch-tab" data-bs-toggle="pill" data-bs-target="#pills-pytorch" type="button" role="tab">PyTorch</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="pills-sklearn-tab" data-bs-toggle="pill" data-bs-target="#pills-sklearn" type="button" role="tab">Scikit-learn</button>
+                    </li>
+                </ul>
+                
+                <!-- Tools Content -->
+                <div class="tab-content" id="pills-tabContent">
+                    <!-- Python Tab -->
+                    <div class="tab-pane fade show active" id="pills-python" role="tabpanel">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <i class="fab fa-python tool-icon"></i>
+                                <h3>Python for AI</h3>
+                                <p>Python is the most popular language for AI and machine learning due to its simplicity and extensive library ecosystem.</p>
+                                <h5>Key Features:</h5>
+                                <ul>
+                                    <li>Simple and readable syntax</li>
+                                    <li>Extensive library support</li>
+                                    <li>Strong community</li>
+                                    <li>Platform independence</li>
+                                </ul>
+                                <h5>Example: Simple Linear Regression</h5>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="code-block">
+                                    <pre><code># Simple Linear Regression in Python
+import numpy as np
+from sklearn.linear_model import LinearRegression
+
+# Sample data
+X = np.array([[1], [2], [3], [4], [5]])
+y = np.array([2, 4, 5, 4, 5])
+
+# Create model
+model = LinearRegression()
+model.fit(X, y)
+
+# Predict
+X_test = np.array([[6], [7]])
+predictions = model.predict(X_test)
+
+print("Predictions for 6 and 7:", predictions)
+print("R-squared:", model.score(X, y))</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- NumPy Tab -->
+                    <div class="tab-pane fade" id="pills-numpy" role="tabpanel">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <i class="fas fa-calculator tool-icon"></i>
+                                <h3>NumPy for Numerical Computing</h3>
+                                <p>NumPy is the fundamental package for scientific computing in Python, providing support for arrays, matrices, and mathematical functions.</p>
+                                <h5>Key Features:</h5>
+                                <ul>
+                                    <li>N-dimensional array object</li>
+                                    <li>Broadcasting functions</li>
+                                    <li>Linear algebra operations</li>
+                                    <li>Fourier transform capabilities</li>
+                                </ul>
+                                <h5>Example: Matrix Operations</h5>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="code-block">
+                                    <pre><code># NumPy Matrix Operations
+import numpy as np
+
+# Create arrays
+a = np.array([[1, 2], [3, 4]])
+b = np.array([[5, 6], [7, 8]])
+
+# Matrix multiplication
+result = np.dot(a, b)
+print("Matrix multiplication:\n", result)
+
+# Element-wise multiplication
+result = a * b
+print("Element-wise multiplication:\n", result)
+
+# Transpose
+print("Transpose of a:\n", a.T)
+
+# Inverse
+print("Inverse of a:\n", np.linalg.inv(a))
+
+# Eigenvalues and eigenvectors
+eigenvalues, eigenvectors = np.linalg.eig(a)
+print("Eigenvalues:", eigenvalues)
+print("Eigenvectors:\n", eigenvectors)</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pandas Tab -->
+                    <div class="tab-pane fade" id="pills-pandas" role="tabpanel">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <i class="fas fa-table tool-icon"></i>
+                                <h3>Pandas for Data Manipulation</h3>
+                                <p>Pandas provides high-performance, easy-to-use data structures and data analysis tools for Python.</p>
+                                <h5>Key Features:</h5>
+                                <ul>
+                                    <li>DataFrame for tabular data</li>
+                                    <li>Data cleaning and transformation</li>
+                                    <li>Time series functionality</li>
+                                    <li>Handling missing data</li>
+                                </ul>
+                                <h5>Example: Data Analysis</h5>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="code-block">
+                                    <pre><code># Pandas Data Analysis
+import pandas as pd
+import numpy as np
+
+# Create DataFrame
+data = {
+    'Name': ['Alice', 'Bob', 'Charlie', 'David', 'Eva'],
+    'Age': [25, 30, 35, 40, 45],
+    'Salary': [50000, 60000, 70000, 80000, 90000],
+    'Department': ['IT', 'HR', 'IT', 'Finance', 'HR']
+}
+df = pd.DataFrame(data)
+
+print("Original DataFrame:")
+print(df)
+
+# Group by department and calculate mean salary
+dept_stats = df.groupby('Department')['Salary'].agg(['mean', 'count', 'std'])
+print("\nDepartment Statistics:")
+print(dept_stats)
+
+# Filter data
+it_employees = df[df['Department'] == 'IT']
+print("\nIT Employees:")
+print(it_employees)
+
+# Add new column
+df['Bonus'] = df['Salary'] * 0.1
+print("\nDataFrame with Bonus:")
+print(df)</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- TensorFlow Tab -->
+                    <div class="tab-pane fade" id="pills-tensorflow" role="tabpanel">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <i class="fas fa-brain tool-icon"></i>
+                                <h3>TensorFlow for Deep Learning</h3>
+                                <p>TensorFlow is an end-to-end open source platform for machine learning developed by Google.</p>
+                                <h5>Key Features:</h5>
+                                <ul>
+                                    <li>Flexible architecture</li>
+                                    <li>Production-ready deployment</li>
+                                    <li>Powerful experimentation</li>
+                                    <li>Support for neural networks</li>
+                                </ul>
+                                <h5>Example: Neural Network</h5>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="code-block">
+                                    <pre><code># TensorFlow Neural Network
+import tensorflow as tf
+from tensorflow.keras.models import Sequential
+from tensorflow.keras.layers import Dense
+import numpy as np
+
+# Generate dummy data
+X = np.random.random((1000, 20))
+y = np.random.randint(2, size=(1000, 1))
+
+# Create model
+model = Sequential()
+model.add(Dense(64, input_dim=20, activation='relu'))
+model.add(Dense(32, activation='relu'))
+model.add(Dense(1, activation='sigmoid'))
+
+# Compile model
+model.compile(loss='binary_crossentropy',
+              optimizer='adam',
+              metrics=['accuracy'])
+
+# Train model
+history = model.fit(X, y, epochs=50, batch_size=32, validation_split=0.2)
+
+# Evaluate model
+loss, accuracy = model.evaluate(X, y)
+print(f"Training Accuracy: {accuracy*100:.2f}%")
+
+# Predict
+sample = np.random.random((1, 20))
+prediction = model.predict(sample)
+print(f"Prediction for sample: {prediction[0][0]:.4f}")</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- PyTorch Tab -->
+                    <div class="tab-pane fade" id="pills-pytorch" role="tabpanel">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <i class="fas fa-project-diagram tool-icon"></i>
+                                <h3>PyTorch for Deep Learning</h3>
+                                <p>PyTorch is an open source machine learning library based on the Torch library, used for applications such as computer vision and natural language processing.</p>
+                                <h5>Key Features:</h5>
+                                <ul>
+                                    <li>Dynamic computation graphs</li>
+                                    <li>Strong GPU acceleration</li>
+                                    <li>Pythonic nature</li>
+                                    <li>Rich ecosystem</li>
+                                </ul>
+                                <h5>Example: Convolutional Neural Network</h5>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="code-block">
+                                    <pre><code># PyTorch CNN Example
+import torch
+import torch.nn as nn
+import torch.optim as optim
+import torch.nn.functional as F
+
+# Define CNN model
+class CNN(nn.Module):
+    def __init__(self):
+        super(CNN, self).__init__()
+        self.conv1 = nn.Conv2d(1, 32, kernel_size=5)
+        self.conv2 = nn.Conv2d(32, 64, kernel_size=5)
+        self.fc1 = nn.Linear(1024, 256)
+        self.fc2 = nn.Linear(256, 10)
+
+    def forward(self, x):
+        x = F.relu(F.max_pool2d(self.conv1(x), 2))
+        x = F.relu(F.max_pool2d(self.conv2(x), 2))
+        x = x.view(-1, 1024)
+        x = F.relu(self.fc1(x))
+        x = self.fc2(x)
+        return F.log_softmax(x, dim=1)
+
+# Create model, loss function, and optimizer
+model = CNN()
+criterion = nn.CrossEntropyLoss()
+optimizer = optim.Adam(model.parameters(), lr=0.001)
+
+# Example training loop (with random data)
+for epoch in range(5):
+    # Dummy data
+    data = torch.randn(64, 1, 28, 28)
+    target = torch.randint(0, 10, (64,))
+    
+    optimizer.zero_grad()
+    output = model(data)
+    loss = criterion(output, target)
+    loss.backward()
+    optimizer.step()
+    
+    print(f'Epoch {epoch+1}, Loss: {loss.item():.4f}')
+
+print("Training completed!")</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Scikit-learn Tab -->
+                    <div class="tab-pane fade" id="pills-sklearn" role="tabpanel">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <i class="fas fa-chart-line tool-icon"></i>
+                                <h3>Scikit-learn for Machine Learning</h3>
+                                <p>Scikit-learn is a free software machine learning library for Python featuring various classification, regression and clustering algorithms.</p>
+                                <h5>Key Features:</h5>
+                                <ul>
+                                    <li>Simple and efficient tools</li>
+                                    <li>Accessible to everybody</li>
+                                    <li>Built on NumPy, SciPy, and matplotlib</li>
+                                    <li>Open source, commercially usable</li>
+                                </ul>
+                                <h5>Example: Classification Pipeline</h5>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="code-block">
+                                    <pre><code># Scikit-learn Classification Pipeline
+from sklearn.datasets import load_iris
+from sklearn.model_selection import train_test_split
+from sklearn.preprocessing import StandardScaler
+from sklearn.decomposition import PCA
+from sklearn.svm import SVC
+from sklearn.pipeline import Pipeline
+from sklearn.metrics import classification_report
+
+# Load dataset
+iris = load_iris()
+X, y = iris.data, iris.target
+
+# Split data
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.2, random_state=42)
+
+# Create pipeline
+pipeline = Pipeline([
+    ('scaler', StandardScaler()),
+    ('pca', PCA(n_components=2)),
+    ('svm', SVC(kernel='rbf', gamma='scale'))
+])
+
+# Train model
+pipeline.fit(X_train, y_train)
+
+# Evaluate
+y_pred = pipeline.predict(X_test)
+print(classification_report(y_test, y_pred))
+
+# Make prediction
+sample = [[5.1, 3.5, 1.4, 0.2]]
+prediction = pipeline.predict(sample)
+print(f"Prediction for sample: {iris.target_names[prediction][0]}")</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- AI Solutions Section -->
+        <div class="row mt-4">
+            <div class="col-12">
+                <div class="ai-solution">
+                    <h3 class="text-center"><i class="fas fa-lightbulb"></i> AI Solutions in Action</h3>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h5>Image Classification with CNN</h5>
+                            <div class="code-block">
+                                <pre><code># Simplified Image Classification
+import tensorflow as tf
+
+# Load dataset
+(x_train, y_train), (x_test, y_test) = tf.keras.datasets.cifar10.load_data()
+
+# Preprocess data
+x_train = x_train.astype('float32') / 255
+x_test = x_test.astype('float32') / 255
+
+# Convert labels to one-hot encoding
+y_train = tf.keras.utils.to_categorical(y_train, 10)
+y_test = tf.keras.utils.to_categorical(y_test, 10)
+
+# Create CNN model
+model = tf.keras.Sequential([
+    tf.keras.layers.Conv2D(32, (3, 3), activation='relu', input_shape=(32, 32, 3)),
+    tf.keras.layers.MaxPooling2D((2, 2)),
+    tf.keras.layers.Conv2D(64, (3, 3), activation='relu'),
+    tf.keras.layers.MaxPooling2D((2, 2)),
+    tf.keras.layers.Conv2D(64, (3, 3), activation='relu'),
+    tf.keras.layers.Flatten(),
+    tf.keras.layers.Dense(64, activation='relu'),
+    tf.keras.layers.Dense(10, activation='softmax')
+])
+
+# Compile and train
+model.compile(optimizer='adam',
+              loss='categorical_crossentropy',
+              metrics=['accuracy'])
+
+model.fit(x_train, y_train, epochs=10, 
+          validation_data=(x_test, y_test))</code></pre>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <h5>Sentiment Analysis with NLP</h5>
+                            <div class="code-block">
+                                <pre><code># Sentiment Analysis Example
+import nltk
+from nltk.sentiment import SentimentIntensityAnalyzer
+import pandas as pd
+
+# Sample reviews
+reviews = [
+    "This product is amazing! I absolutely love it.",
+    "Terrible experience. Would not recommend to anyone.",
+    "It's okay, nothing special but gets the job done.",
+    "Outstanding quality and excellent customer service!",
+    "Poor quality product, broke after two days of use."
+]
+
+# Initialize sentiment analyzer
+sia = SentimentIntensityAnalyzer()
+
+# Analyze each review
+results = []
+for review in reviews:
+    sentiment_scores = sia.polarity_scores(review)
+    compound_score = sentiment_scores['compound']
+    
+    # Classify based on compound score
+    if compound_score >= 0.05:
+        sentiment = "Positive"
+    elif compound_score <= -0.05:
+        sentiment = "Negative"
+    else:
+        sentiment = "Neutral"
+    
+    results.append({
+        'Review': review,
+        'Compound Score': compound_score,
+        'Sentiment': sentiment
+    })
+
+# Create DataFrame
+df = pd.DataFrame(results)
+print(df)</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer text-center mt-4">
+        <div class="container">
+            <p>Developed by Dr. P.R. Banerjee</p>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
